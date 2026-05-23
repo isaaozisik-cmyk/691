@@ -1,0 +1,11 @@
+[project]
+name = "astrogate-v6-9-modular"
+version = "6.9.2"
+description = "AstroGate v6.8 scanner/portal plus v6.9 modular quant layer with Colab proxy token access"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["."]
